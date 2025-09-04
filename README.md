@@ -19,3 +19,9 @@ pnpm dev
 ## 注意
 - 画像APIは `gpt-image-1` を使用（SDKがURLで返す場合とbase64で返す場合の両対応）。
 - コスト抑制のため画像は「候補を選んだ時のみ」生成します。
+
+## 開き方（ワンクリック起動）
+
+[![Open in GitHub Codespaces](https://github.com/codespaces/badge.svg)](
+https://codespaces.new/pythonkaifa479-netizen/mnemonic-mvp?quickstart=1
+)
