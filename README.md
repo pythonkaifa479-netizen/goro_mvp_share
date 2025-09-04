@@ -23,5 +23,5 @@ pnpm dev
 ## 開き方（ワンクリック起動）
 
 [![Open in GitHub Codespaces](https://github.com/codespaces/badge.svg)](
-https://codespaces.new/pythonkaifa479-netizen/mnemonic-mvp?quickstart=1
+https://codespaces.new/pythonkaifa479-netizen/goro_mvp_share?quickstart=1
 )
